@@ -1,6 +1,9 @@
 # CivilTwin Studio — Structural Analysis & Engineering Digital Twin
 Created by Anish Kumar. Educational B.Tech Civil Engineering project.
 
+## Live Demo
+https://anishsahgal2010.github.io/civiltwin-studio/
+
 ## Run
 Open folder in VS Code and run `index.html` with Live Server. No dependencies/API/backend required.
 
